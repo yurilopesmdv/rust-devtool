@@ -125,7 +125,7 @@ jobs:
         run: rustup toolchain install stable --profile minimal
 
       - name: Prepare Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
@@ -262,7 +262,7 @@ jobs:
 
       - name: Prepare Node
         if: matrix.stack == 'express-ts' || matrix.stack == 'nest-ts'
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
@@ -449,7 +449,7 @@ jobs:
       - name: Prepare Rust
         run: rustup toolchain install stable --profile minimal --component rustfmt --component clippy
       - name: Prepare Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
@@ -497,7 +497,7 @@ jobs:
       - name: Prepare Rust
         run: rustup toolchain install stable --profile minimal
       - name: Prepare Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
